@@ -491,7 +491,7 @@
           {
             id: 'web-business',
             title: '6–8 Page Business Website',
-            price: 15999,
+            price: 14999,
             billing: 'one-time',
             billingLabel: 'One-Time Build',
             badge: 'Most Popular',
@@ -813,6 +813,29 @@
                 `;
               }).join('')}
             </div>
+
+            ${serviceKey === 'webdev' ? `
+              <div class="max-w-4xl mx-auto mt-10 rounded-2xl border border-orange-500/30 bg-slate-800/70 p-6 sm:p-8">
+                <div class="text-center mb-6">
+                  <span class="text-xs font-bold uppercase tracking-wider text-orange-300">Optional Add-ons</span>
+                  <h3 class="font-display font-extrabold text-2xl text-white mt-2">Need More Pages or SEO?</h3>
+                  <p class="text-sm text-slate-300 mt-2">Add these services to any website package as needed.</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div class="rounded-xl bg-slate-900 border border-slate-700 p-5">
+                    <div class="text-sm font-semibold text-white">Additional Page Creation</div>
+                    <div class="font-display font-extrabold text-2xl text-orange-400 mt-2">₹1,000 <span class="text-xs font-medium text-slate-400">/ page</span></div>
+                    <p class="text-xs text-slate-400 mt-2">Custom page layout, content placement and responsive design. Applies to pages beyond the package limit.</p>
+                  </div>
+                  <div class="rounded-xl bg-slate-900 border border-slate-700 p-5">
+                    <div class="text-sm font-semibold text-white">On-Page SEO for Additional Page</div>
+                    <div class="font-display font-extrabold text-2xl text-orange-400 mt-2">₹750 <span class="text-xs font-medium text-slate-400">/ page</span></div>
+                    <p class="text-xs text-slate-400 mt-2">Keyword targeting, SEO title and meta description, heading structure, image alt text and internal linking.</p>
+                  </div>
+                </div>
+                <p class="text-center text-xs text-slate-400 mt-5">Content writing, advanced functionality and ongoing monthly SEO are quoted separately. Final cost depends on page requirements.</p>
+              </div>
+            ` : ''}
           </div>
         </section>
       `;
